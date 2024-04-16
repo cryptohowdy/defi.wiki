@@ -1,5 +1,3 @@
-# How to launch a token (wen token)
-
 ## Introduction
 
 This is a prescriptive guide on how to launch a token successfully, based on my experience in launching many successful (and some poor) tokens.
