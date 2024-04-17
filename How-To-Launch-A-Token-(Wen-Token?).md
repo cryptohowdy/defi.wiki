@@ -22,7 +22,7 @@ Setup a strong clear website. Setup your Telegram/Discord community channel and 
 
 Pitch deck: Make sure the first page says exactly what your product does. And how it will make the reader money. Circulate this to potential seed and presale holders for feedback. Be open and receptive for feedback - Remember they are your customers. Set plenty of time for seed. Set a tighter deadline on presale amount - This helps provide a little FOMO, excitement, and high presale fill.
 
-## Decide initial MC, price, liquidity, tokenomics, how much you need to raise
+## Decide Initial MC, Price, Liquidity, Tokenomics, Funds Needed
 ### Market Cap
 Figure out your initial target MC. This will be a function of however much you raise.
 Decide how many tokens you want to mint. It's a little arbitrary - 1,000,000 is a nice round number, and makes it easy for people to mentally convert price to MC. Some projects like to use 10M, 100M etc. to make things look good. The higher the token count, the lower the token price respectively.
@@ -62,7 +62,7 @@ A typical tokenomics plan looks similar like this:
 * Remainder 65% - Open on the market
 
 
-## Initial fund raising
+## Initial Fund Faising
 Why would you want to do an initial fund raise, rather than a Fair Launch (Whereby a token is launched with liquidity, then team members, KOLs etc. buy immediately)?
 
 Fund raising brings you money for the bootstrap and early phase liquidity, marketing, getting early supporters, pumping the initial community. Without this you will struggle with a strong launch trajectory, and struggle with bootstrapping your community.
@@ -115,7 +115,7 @@ At the following MC levels add 1eth+tokens further liquidity: 100k, 150k, 200k, 
 ### Presale vs Fair Launch
 With a seed and pre-sale investment round, it's easier to gain KOLs and bootstrap an initial community. With a fair launch, there is none of that and is more of an uphill climb to get to a similar point.
 
-### CEX listing
+### CEX Listing
 CEX listings are typically bearish events - Bigger buyers can get out with less price impact so they will. If you don't have a large enough community or sufficient volume, then the CEX will eventually delist you - This doesn't look great for a project, and can indicate "this is a dead project". You will need to spend 60k+ for listing fees. You will also need to fill the CEX liquidity pool yourself - The CEX typically won't do this for you. For supplying liquidity, you will either have to MM yourself (hummingbot) or pay $kk in eth/tokens monthly to a MM. You need both sides for MM, which means you need to collect a lot of token and a lot of ETH. Whether that means buying tokens, or selling tokens. Just be sure you have capital to do this.
 
 CEX exchanges also require a certain level of DEX volume. That needs to be maintained otherwise your token will be delisted.
