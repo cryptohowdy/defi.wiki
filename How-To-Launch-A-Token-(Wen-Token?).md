@@ -82,7 +82,7 @@ Post-launch taxes: 5/5 is ok, but slows volume down. 2/2 is better for volume bu
 
 ## Create Your Token
 Create some wallets: Deployer wallet (Which will create your token contract). Marketing wallet (For tax), Other wallets (for Team/Ops distributions. Liquidity tokens can be held in the Ops wallet). Fund the deployer wallet with ~$300 in eth.
-There are various token generator websites that you can use - [20lab.app](http://20lab.app/) and [team.finance](http://team.finance/) are examples. You can pay a dev to build a token contract, but if you don't need any special features then stick with a generator.
+There are various token generator websites that you can use - [20lab.app](https://20lab.app/?xr=3vZkxr8hK3NRS5m7cFUpAYAZkGf3) and [team.finance](http://team.finance/) are examples. You can pay a dev to build a token contract, but if you don't need any special features then stick with a generator.
 Mint the required amount of tokens into your Deployer wallet. Distribute as you need to Team and Ops wallets.
 
 ## Launch Plan
@@ -99,7 +99,7 @@ Set taxes very high to start. Catch snipers. Reduce slowly. You want to suck as 
 Add a good initial amount of liquidity 10k LP with a 50k initial MC is strong.
 
 ## Immediately After Launch
-Lock liquidity - Lock the liquidity LP as soon as you can using something like [team.finance](http://team.finance/) for at least 1yr. This assures holders that you won't rugpull.
+Lock liquidity - Lock the liquidity LP as soon as you can using something like [team.finance](http://team.finance/) (*Use 0xD1d901A6c61F7687c5c34b6445D4aFd81fa53452 referral address for 10% discount) for at least 1yr. This assures holders that you won't rugpull.
 
 Reduce taxes - After an hour, reduce tax in a few steps down to your final tax level.
 
