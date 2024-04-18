@@ -2,16 +2,16 @@
 
 This is a prescriptive guide on how to launch a token successfully, based on my experience in launching many successful (and some poor) tokens.
 
-If you would like more hands-on and tailored guidance, then let's chat on telegram https://t.me/cryptohowdy. Feel free to send feedback and comments to improve this doc - credits at the bottom.
+If you would like more hands-on and tailored guidance, then let's chat on telegram https://t.me/cryptohowdy. Feel free to send feedback and comments to improve this doc. Credits at the bottom.
 
 ## General Steps
 So, how do you launch your own token? The general steps are:
 * Get your project, website and pitch deck right
-* Decide initial market cap, price, liquidity amount, and tokenomics
-* Plan your initial fund raise
-* Decide taxes
-* Create token
-* Launch Plan:
+* Decide Initial MC, Price, Liquidity, Tokenomics, Funds Needed
+* Initial Fund Raising
+* Decide Taxes
+* Create Your Token
+* Launch Plan
  * Adding Liquidity (The Launch!)
  * Launch Taxes
 * After Launch
@@ -62,18 +62,18 @@ A typical tokenomics plan looks similar like this:
 * Remainder 65% - Open on the market
 
 
-## Initial Fund Faising
+## Initial Fund Raising
 Why would you want to do an initial fund raise, rather than a Fair Launch (Whereby a token is launched with liquidity, then team members, KOLs etc. buy immediately)?
 
 Fund raising brings you money for the bootstrap and early phase liquidity, marketing, getting early supporters, pumping the initial community. Without this you will struggle with a strong launch trajectory, and struggle with bootstrapping your community.
 
-Set limits on max amount per person, to avoid wallets that are too big. When someone sends you ETH in the seed/presale round, capture their wallet address, txid, tg/discord username. Review and follow up after launch to make sure people haven't dumped.
+Set limits on max amount per person, to avoid wallets that are too big. When someone sends you ETH in the seed/presale round, capture their wallet address, transaction id (txid), telegram/discord username. Review and follow up after launch to make sure people haven't dumped.
 
 Seed round - Bring in your initial network. KOLs and other people that will bring interest to your token launch. Set the price lower than your target price. Low enough to get a 3-5-10x. But not too high, as otherwise your seeders will just dump. Everyone is doing this for money. You want them to think they can get 50-100x.
 
 Presale round - Your KOLs should help you generate initial interest for presale. Aim for 2-3x.
 
-Set the expectation that seed and presalers should only sell up to 1/3rd of their initial amount. This supports initial price and avoids the usual pattern of big pump -> drop -> mini second pump -> drop -> tail off. Most will probably still dump though. You get the initial capital which is the main thing to bootstrap you.
+Set the expectation that seed and pre-sale investors should only sell up to 1/3rd of their initial amount. This supports initial price and avoids the usual pattern of big pump -> drop -> mini second pump -> drop -> tail off. Most will probably still dump though. You get the initial capital which is the main thing to bootstrap you.
 
 Vesting - Consider this for the seed round, to enforce HODL vs the gains the will get. If you do, stagger out the vesting so any periodic sells are smaller.
 
@@ -89,7 +89,7 @@ Mint the required amount of tokens into your Deployer wallet. Distribute as you 
 ### Inform & Protect Community
 Very frequently, a scammer will come into your room and announce a fake token. To protect from this, make sure you give an early warning that the token CA will only be announced via a pinned message. Communicate this regularly. Set a rough target date and time for launch. Mute the community 2hrs before launch, and 30 mins after. Make sure you communicate once the liquidity has been added and that taxes are high.
 
-### Airdrop tokens to seed and presalers
+### Airdrop Tokens To Seed And Pre-sale Investors
 Use an app like [disperse.app](http://disperse.app/) to airdrop from your deployer wallet to seed and presale wallets.
 
 ### Launch Taxes
@@ -109,7 +109,7 @@ Announce when taxes are at their final level, and unmute the room.
 Setup listing on dexscreener, dextools, CoinGecko, CMC, etherscan.
 
 ## Subsequent Liquidity
-At the following MC levels add 1eth+tokens further liquidity: 100k, 150k, 200k, 300k, 500k, 750k, 1m. Use your tokens reserved for liquidity first, then buyback & LP from initial money & taxes. After the initial phase, a 1eth LP will be worth less % wise, but it's still important to feed the beast. LP makes price more sticky around the level you add it - minimising price impact for buy and sell. Yes it slows down price rises. But it also helps big holders to buy in and sell off more easily. That additional big holder volume is good for price impact too, supporting price when early buyers sell. Net-net, it's worth doing.
+At the following MC levels add 1 eth+tokens further liquidity: 100k, 150k, 200k, 300k, 500k, 750k, 1m. Use your tokens reserved for liquidity first, then buyback & LP from initial money & taxes. After the initial phase, a 1 eth LP will be worth less % wise, but it's still important to feed the beast. LP makes price more sticky around the level you add it - minimising price impact for buy and sell. Yes it slows down price rises. But it also helps big holders to buy in and sell off more easily. That additional big holder volume is good for price impact too, supporting price when early buyers sell. Net-net, it's worth doing.
 
 ## Miscellaneous
 ### Presale vs Fair Launch
