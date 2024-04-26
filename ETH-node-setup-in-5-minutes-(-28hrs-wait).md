@@ -1,4 +1,4 @@
-## ETH node setup in 5 minutes (+28hrs wait)
+## Introduction
 
 What follows is a TLDR for setting up an ETH node. It assumes you have a basic knowledge of Linux, and is debian/ubuntu-biased with commands.
 
