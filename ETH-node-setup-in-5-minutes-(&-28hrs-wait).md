@@ -80,7 +80,9 @@ sudo systemctl enable lighthouse
 sudo systemctl start lighthouse
 ```
 
-## Watch Initial Sync
+## Wait & Watch Initial Sync
+Syncing a complete eth node (geth and lighthouse) will take upwards of 28hrs. You can watch the progress of the sync with the commands below.
+
 ```
 sudo journalctl -f -u geth -u lighthouse.service
 sudo journalctl -f -u geth -u lighthouse.service --grep 'Syncing|Downloading|est_time'
